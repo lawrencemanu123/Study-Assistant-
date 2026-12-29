@@ -89,7 +89,7 @@ def study_assistant(user_question: str, persona: str, retries: int = 3) -> str:
                     config=types.GenerateContentConfig(
                         system_instruction=system_prompt,
                         temperature=0.5,
-                        max_output_tokens=600,
+                        max_output_tokens=1000,
                     ),
                     contents=user_question,
                 )
